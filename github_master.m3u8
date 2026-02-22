@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=1200000,RESOLUTION=1280x960
+https://raw.githubusercontent.com/versr27/e9ff33ccb07d6094/refs/heads/master/960p/github_playlist_960p.m3u8?_cb=1771729263
+#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720
+https://raw.githubusercontent.com/versr27/e9ff33ccb07d6094/refs/heads/master/720p/github_playlist_720p.m3u8?_cb=1771729263
